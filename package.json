@@ -1,0 +1,18 @@
+{
+  "name": "hybridnotes-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "HybridNotes AI — Firebase Hybrid Inference demo for #BuildHybridAI 2026",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^11.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
